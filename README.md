@@ -2,7 +2,7 @@
 
 An end-to-end analytics and machine learning project on NHS England A&E data: cleaning 34 months of provider-level data, forecasting national demand, predicting trust-level 4-hour breach rates, and presenting everything in an interactive dashboard.
 
-**Live dashboard:** https://gms321.github.io/nhs-ae-demand-forecast-dashboard/
+**Live dashboard:** (https://github.com/GMS321/nhs-ae-demand-forecast-dashboard)
 
 ## Business question
 Where and when will A&E pressure peak, and which trusts are most at risk of missing the 4-hour standard next month?
